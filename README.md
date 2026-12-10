@@ -1,2 +1,2 @@
 # Project-Vanta-
-repository for developing the mod
+Project Vanta official
